@@ -7,7 +7,7 @@ A comprehensive, full-stack e-commerce web application inspired by Myntra. This 
 - User Authentication: Secure registration and login (uses JWT & OTP).
 - Product Catalog: Browse through different categories like Men's T-Shirts, Women's Kurtas, and more.
 - Cart & Booking: Add items to cart, manage quantities, and checkout seamlessly.
-- \*\*Address Management: Add, edit, and select delivery addresses.
+- Address Management: Add, edit, and select delivery addresses.
 - Responsive UI: Built with React, Reactstrap, and Bootstrap for a mobile-friendly shopping experience.
 - RESTful API: Structured backend using Node.js, Express, and MySQL.
 
