@@ -1,0 +1,503 @@
+.tshirt-main {
+  margin-top: 1rem;
+
+  /* ================= TOP SECTION ================= */
+
+  .top-section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-left: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid lightgray;
+    
+    transition: all 0.2s ease;
+
+     &.filter-open {
+    border-bottom: none;
+  }
+
+    p {
+      margin: 4px 0;
+      font-size: 14px;
+    }
+
+    .top-row {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      margin-top: 8px;
+
+      h6 {
+        font-weight: 600;
+        font-size: 14px;
+        margin-right: 2rem;
+      }
+
+
+      .bundle {
+        display: flex;
+        gap: 2rem;
+        margin-left: 200px;
+
+        button {
+          background: none;
+          border: none;
+          outline: none;
+          box-shadow: none;
+          font-size: 14px;
+          cursor: pointer;
+          padding-bottom: 4px;
+          position: relative;
+
+          &:focus {
+            outline: none;
+            box-shadow: none;
+          }
+
+          &:hover {
+            background-color: #e0e0e0;
+          }
+
+
+        }
+
+        .active-btn {
+          font-weight: 600;
+
+         
+        }
+      }
+
+      /* ================= RECOMMENDED DROPDOWN ================= */
+
+      .rec-dropdown {
+        margin-left: auto;
+        position: relative;
+        margin-right: 4rem;
+
+        .btn-toggle {
+          border: 1px solid lightgray;
+          background: white;
+
+          .rec-btn {
+            border: none;
+            background: transparent;
+            padding: 6px 12px;
+            width: 260px;
+            text-align: left;
+            font-size: 14px;
+            cursor: pointer;
+
+            span {
+              color: #777;
+              margin-right: 4px;
+            }
+          }
+        }
+
+        .rec-menu-dropdown {
+          position: absolute;
+          top: 100%;
+          left: 0;
+          width: 100%;
+          border: 1px solid #eaeaea;
+          background: white;
+          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+          z-index: 10;
+
+          .rec-items {
+            font-size: 14px;
+            padding: 10px 14px;
+            cursor: pointer;
+
+            &:hover {
+              background-color: #f5f5f5;
+            }
+          }
+        }
+      }
+    }
+
+  }
+
+
+
+ .content-section {
+     display: flex;
+     align-items: flex-start;
+     
+
+    .side-filter {
+     position: sticky;
+     display: flex;
+     flex-direction: column;
+     align-items: stretch;
+     margin-top: -1rem;
+     min-width: 300px;
+     border-right: 1px solid lightgray;
+
+    .side-category {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      border-top: 1px solid lightgray;
+      border-bottom: 1px solid lightgray;
+      padding: 1.5rem;
+      .c-title{
+        margin-bottom: 1rem;
+      }
+      .c-inp {
+        margin-right: 0.5rem;
+        border-color: 1px solid lightgray;
+      }
+    }
+    .side-brand {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      border-bottom: 1px solid lightgray;
+      padding: 1.5rem;
+    
+
+    .s-timg {
+      display: flex;
+      align-items: center;
+      margin-bottom: 1rem;
+      width: 100%;
+      justify-content: space-between;
+
+      .b-title {
+         margin-right: 1rem;
+      }
+      .s-icon {
+        border-radius: 50%;
+        background-color: rgb(226, 224, 224);
+        color: gray;
+        font-size: small;
+        width: 2rem;
+        height: 2rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+      }
+      .b-inp {
+        border-radius: 2rem;
+        background-color: rgb(235, 234, 234);
+        padding: 5px 10px;
+        border: none;
+        width: 150px;
+      }
+      .close {
+        cursor: pointer;
+        font-size: small;
+      }
+    }
+
+
+      
+      .c-inp {
+        margin-right: 1rem;
+        width: 40px;
+      }
+    }
+
+    .side-price {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      border-bottom: 1px solid lightgray;
+      padding: 1.5rem;
+      gap: 1rem;
+
+      .price-slider {
+        width: 100%;
+        appearance: none;
+        height: 4px;
+        background: #ffd6e0;
+        border-radius: 5px;
+        outline: none;
+      }
+
+      /* Pink filled track */
+      .price-slider::-webkit-slider-thumb {
+        appearance: none;
+        width: 18px;
+        height: 18px;
+        background: #ff3f6c;
+        border-radius: 50%;
+        cursor: pointer;
+      }
+
+      .price-slider::-moz-range-thumb {
+        width: 18px;
+        height: 18px;
+        background: #ff3f6c;
+        border-radius: 50%;
+        cursor: pointer;
+      }
+
+      .price-range {
+        font-weight: 600;
+      }
+    }
+    .side-colors {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      border-bottom: 1px solid lightgray;
+      padding: 1.5rem;
+      .s-cimg {
+        display: flex;
+        align-items: center;
+        margin-bottom: 1rem;
+        width: 100%;
+        justify-content: space-between;
+
+        .search {
+          border-radius: 50%;
+          background-color: rgb(234, 234, 234);
+          cursor: pointer;
+          width: 2rem;
+          height: 2rem;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+        }
+        .c-inp {
+          width: 150px;
+          border-radius: 1rem;
+          padding: 5px 10px;
+          background-color: rgba(235, 234, 234);
+          border: none;
+        }
+        .close {
+          cursor: pointer;
+        }
+      }
+      .c-inp {
+        margin-right: 0.5rem;
+      }
+    }
+    .side-discount {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      border-bottom: 1px solid lightgray;
+      padding: 1.5rem;
+      .c-inp {
+         margin-right: 0.5rem;
+      }
+    }
+  }
+
+  .right-section {
+     flex: 1;
+  display: flex;
+  flex-direction: column;
+   
+
+   /* ================= FILTER PANEL ================= */
+
+    .filter-panel {
+      width: 100%;
+      max-height: 0;
+      overflow: hidden;
+      // transition: all 0.3s ease;
+      margin-left: 273px;
+      
+       
+      // border-bottom: 1px solid transparent;
+
+      &.panel-open {
+        max-height: 200px;
+        padding: 20px 0;
+        margin-left: 0rem;
+        // border-top: 1px solid #eaeaea;
+        // border-bottom: 1px solid #eaeaea;
+        box-shadow: 0px 7px 16px rgba(0, 0, 0, 0.08);
+      }
+
+      /* Bundles row */
+      .filter-row {
+        display: flex;
+        gap: 30px;
+        margin-left: 1.5rem;
+                
+
+        label {
+          display: flex;
+          align-items: center;
+           gap: 8px;
+          font-size: 14px;
+          cursor: pointer;
+
+          input {
+            cursor: pointer;
+          }
+        }
+      }
+
+      /* Country & Size column */
+      .filter-column {
+        display: flex;
+        
+        gap: 3rem;
+        padding-left: 20px;
+
+        label {
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          font-size: 14px;
+          cursor: pointer;
+
+          input {
+            cursor: pointer;
+          }
+        }
+      }
+
+     .filter-size {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 0rem;
+      padding-left: 20px;
+      align-items: flex-start;
+      text-align: left;
+
+     }
+
+    }
+
+
+  .mentshirt-container {
+  flex: 1;  // very important
+  padding: 10px 40px;
+
+  .tshirt-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); // 4 products per row
+    gap: 40px;
+  }
+
+  .product-card {
+    width: 100%;        // IMPORTANT
+    margin: 0;          // REMOVE margin-left
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    overflow: hidden;
+    background: #fff;
+    transition: box-shadow 0.3s ease;
+    cursor: pointer;
+
+    &:hover {
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .product-image {
+      width: 100%;
+      height: 300px;
+      background: #f5f5f5;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+
+
+        .product-details {
+          text-align: left;
+          padding: 12px 16px;
+          display: flex;
+          flex-direction: column;
+          gap: 4px;
+
+          .brand {
+            font-size: 16px;
+            font-weight: 700;
+            color: #282c3f;
+            text-transform: uppercase;
+          }
+
+          .name {
+            font-size: 14px;
+            color: #535766;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+          }
+
+          .price {
+            font-size: 14px;
+            color: #282c3f;
+            margin-top: 4px;
+            font-weight: 500;
+          }
+        }
+      }
+    }
+
+    }
+
+
+  }
+
+
+  .mentshirt-footer {
+    padding: 2rem 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(247, 245, 245);
+    gap: 3rem;
+    margin-top: 2rem;
+    .left-f {
+      display: flex;
+      flex-direction: column;
+      align-items: start;
+      text-align: left;
+       width: 700px;
+       padding-top: 2rem;
+      .left-title {
+        text-transform: uppercase;
+        display: flex;
+        align-items: center;
+        transform: translateX(9.5rem);
+        margin-bottom: 1rem;
+      }
+      .left-t2 {
+        // align-items: self-start;
+        // transform: translateX(-9.7rem);
+        margin-bottom: 0.5rem;
+      }
+    }
+    .right-f  {
+      display: flex;
+      flex-direction: column;
+      margin-top: -28rem;
+
+      .right-c {
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+        .left-content {
+          text-align: left;
+        }
+        .right-content {
+          text-align: left;
+        }
+      }
+    }
+  }
+
+
+
+
+
+ }
+
+ 

@@ -1,0 +1,38 @@
+*{
+   padding: 0;
+   margin: 0;
+   box-sizing: border-box;
+}
+
+
+.otp-container {
+   background-color: pink;
+   padding-top: 2rem;
+
+   .otp-contents {
+      width: 480px;
+      height: 1000px;
+      background-color: white;
+      margin: 0 auto;
+      padding-top: 4rem;
+
+      .otp-img {
+         width: 120px;
+         height: auto;
+         margin-left: -14rem;
+         margin-bottom: 2rem;
+      }
+      .in-contents {
+         display: flex;
+         flex-direction: column;
+         align-items: self-start;
+         margin-left: 3rem;
+         .otp-btn {
+            color: rgb(242, 156, 170);
+            border: none;
+            background-color: white;
+
+         }
+      }
+   }
+}

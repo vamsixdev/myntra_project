@@ -1,0 +1,57 @@
+* {
+   padding: 0;
+   margin: 0;
+   box-sizing: border-box;
+}
+
+.register-container  {
+   padding-top: 2rem;
+   background-color: pink;
+ 
+  .register-input {
+   width: 480px;
+   height: 1000px;
+   background-color: white;
+   margin: 0 auto;
+   padding-top: 3rem;
+
+   .off-img {
+      width: 480px;
+      height: auto;  
+   }
+   .r-contents {
+      margin-left: 2rem;
+      margin-top: 2rem;
+
+      .form-contents {
+         display: flex;
+         flex-direction: column;
+         align-items: self-start;
+         justify-content: center;
+         gap: 2rem;
+         margin-top: 1rem;
+
+         .inp-wrapper {
+            display: flex;
+            align-items: center;
+            border: 1px solid lightgray;
+            padding: 8px 16px;
+
+            &:focus-within{
+                border: 1px solid black;
+            }
+         }
+         .r-btn {
+            padding: 4px 8px;
+            border: none;
+            border-radius: 6px;
+            background-color: pink;
+            color: black;
+            width: 350px;
+         }
+      }
+
+   }
+  }
+
+}

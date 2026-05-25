@@ -1,0 +1,196 @@
+.footer {
+  background-color: #fafbfc;
+  padding: 3rem 10rem;
+  
+  justify-content: flex-start;
+  gap: 4rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+.first-section {
+  display: flex;
+  gap: 4rem;
+ .footer-column {
+  display: flex;
+  flex-direction: column;
+
+  h6 {
+   text-align: left;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #282c3f;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+
+    li {
+      font-size: 13px;
+      color: #696b79;
+      margin-bottom: 6px; 
+      cursor: pointer;
+
+      &:hover {
+        color: #282c3f;
+      }
+    }
+  }
+  .useful-links {
+  margin-top: 30px;
+
+  h6 {
+    margin-bottom: 15px;
+  }
+}
+
+}
+
+
+.experience {
+  .store-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+
+    img {
+      height: 42px;
+      cursor: pointer;
+    }
+  }
+
+  .keep {
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #282c3f;
+    text-align: left;
+  }
+
+  .social-icons {
+    display: flex;
+    gap: 15px;
+    font-size: 24px;
+    color: #696b79;
+
+    svg {
+      cursor: pointer;
+    }
+  }
+}
+
+.fourth {
+  display: flex;
+  flex-direction: column;
+  .original-container {
+    display: flex;
+    margin-bottom: 1rem;
+
+    img {
+      height: 45px;
+      margin-right: 0.5rem;
+    }
+    p{
+      text-align: left;
+    }
+    
+  }
+  .back-container {
+    display: flex;
+    img {
+      height: 45px;
+      margin-right: 0.5rem;
+    }
+     p{
+      text-align: left;
+    }
+  }
+}
+
+}
+
+
+.popular-searches {
+  margin-top: 2rem;
+ .popular-title {
+  //text-align: left;
+   display: flex;
+   align-items: self-start;
+
+ }
+  .search-row {
+    margin-top: 1.5rem;
+    
+    .list-row {
+      display: flex;
+       color: #696b79;
+      cursor: pointer;
+      text-align: left;
+    }
+  }
+  .popular-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 2.5rem;
+    margin-bottom: 2rem;
+    div {
+      color: #696b79;
+      span {
+        color: blue;
+        cursor: pointer;
+      }
+    }
+
+  }
+}
+
+.address {
+  margin-bottom: 2rem;
+  .address-title {
+  display: flex;
+  align-items: self-start;
+ }
+ .address-holder {
+ margin-top: 2rem;
+ display: flex;
+ gap: 400px;
+  
+  .address-myntra {
+    display: flex;
+     flex-direction: column;
+    align-items: self-start;
+    p {
+      color: #696b79;
+      margin-bottom: 3px;
+    }
+  }
+  .address-2 {
+    color: #696b79;
+    margin-top: 6rem;
+  }
+}
+}
+
+.footer-description {
+  .des-title {
+    display: flex;
+    align-items: self-start;
+  }
+
+  .footer-para {
+    color: #696b79;
+    text-align: left;
+  }
+  .list-holder {
+    text-align: left;
+    .list {
+    color: #696b79;
+  }
+
+  }
+}

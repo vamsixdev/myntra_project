@@ -1,0 +1,107 @@
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.genz-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    .genz-carousel {
+        width: 100%;
+        margin-top: 2rem;
+        padding-bottom: 50px;
+
+        .carousel {
+            position: relative;
+        }
+
+        .carousel-inner {
+            overflow: visible;
+        }
+
+        .carousel-item {
+            width: 100%;
+        }
+
+        .genz-carousel-img {
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+            max-height: 500px;
+            object-fit: contain;
+            display: block;
+            cursor: pointer;
+        }
+
+        .carousel-indicators {
+            position: absolute;
+            bottom: -35px;
+            margin: 0;
+            padding: 0;
+
+            button {
+                width: 10px;
+                height: 10px;
+                border-radius: 50%;
+                background-color: #ccc;
+                border: none;
+                margin: 0 5px;
+                opacity: 0.5;
+            }
+
+            button.active {
+                background-color: rgb(43, 42, 42);
+                opacity: 1;
+            }
+        }
+    }
+     .genz-hr {
+         display: flex;
+         img {
+            width: 750px;
+         }
+     }
+
+    .genz-drip {
+        width: 100%;
+        margin-top: 2rem;
+        padding: 0 1rem;
+
+        h3 {
+            text-align: left;
+            letter-spacing: 0.3rem;
+            margin-left: 1rem;
+            margin-bottom: 1.5rem;
+            font-size: 1.5rem;
+            text-transform: uppercase;
+        }
+
+        .genz-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            width: 100%;
+            padding: 1rem 2rem;
+
+            .genz-grid-row {
+                display: grid;
+                grid-template-columns: repeat(5, 1fr);
+                gap: 0.5rem;
+                width: 100%;
+            }
+
+            .genz-grid-img {
+                width: 100%;
+                height: auto;
+                object-fit: contain;
+                cursor: pointer;
+                display: block;
+            }
+        }
+    }
+}
