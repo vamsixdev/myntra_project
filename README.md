@@ -2,7 +2,7 @@
 
 A comprehensive, full-stack e-commerce web application inspired by Myntra. This project features a React frontend and a Node.js/Express backend with a MySQL database. It includes user authentication, a product catalog, shopping cart functionality, address management, and order booking capabilities.
 
-## 🚀 Features
+## Features
 
 - User Authentication: Secure registration and login (uses JWT & OTP).
 - Product Catalog: Browse through different categories like Men's T-Shirts, Women's Kurtas, and more.
