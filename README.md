@@ -1,4 +1,4 @@
-Myntra Clone - Full Stack E-Commerce Platform
+Full Stack E-Commerce Platform
 
 A comprehensive, full-stack e-commerce web application inspired by Myntra. This project features a React frontend and a Node.js/Express backend with a MySQL database. It includes user authentication, a product catalog, shopping cart functionality, address management, and order booking capabilities.
 
